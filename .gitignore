@@ -1,0 +1,16 @@
+# Bytecode cache
+__pycache__/
+*.pyc
+
+# Virtual environment (you don't want to track this)
+venv/
+
+# Specific unwanted audio files
+hello.mp3
+temp.mp3
+
+# Unused script
+say.py
+
+# macOS metadata
+.DS_Store
